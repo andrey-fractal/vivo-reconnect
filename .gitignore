@@ -1,0 +1,9 @@
+.DS_Store
+build/
+.build/
+*.app/
+*.log
+config.json
+historyPhone.json
+.env
+.env.*
